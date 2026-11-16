@@ -77,7 +77,7 @@
     });
     var weekVolume = weekLogs.reduce(function (a, l) { return a + S.volumeOfLog(l); }, 0);
 
-    var durations = logs.map(S.durationMin).filter(function (d) { return d && d > 0 && d < 240; });
+    var durations = logs.map(S.durationMin).filter(function (d) { return d; });
     var avgDuration = durations.length
       ? Math.round(durations.reduce(function (a, b) { return a + b; }, 0) / durations.length)
       : null;
@@ -176,6 +176,20 @@
 
     var u = S.unit();
 
+    // Capita di dimenticare la seduta aperta e chiuderla giorni dopo: meglio
+    // dirlo subito, invece di lasciare che se ne accorga lo storico.
+    var eta = S.activeAgeMin();
+    var avviso = eta > 360
+      ? '<section class="card callout">' +
+          '<h3>Questa seduta è aperta da ' + (eta >= 1440
+            ? Math.round(eta / 1440) + ' giorni'
+            : Math.round(eta / 60) + ' ore') + '</h3>' +
+          '<p>Se è di oggi va tutto bene. Se invece te l\'eri dimenticata aperta, chiudila pure: ' +
+          'la durata viene calcolata fino all\'ultima serie che hai spuntato, non fino ad adesso. ' +
+          'Se non ci hai registrato niente, usa <em>Annulla sessione</em>.</p>' +
+        '</section>'
+      : '';
+
     var exercises = workout.exercises.map(function (slot) {
       var activeId = S.activeVariant(active, slot.id);
       var ex = D.getExercise(activeId);
@@ -249,7 +263,7 @@
         '<strong>' + esc(workout.focus) + '</strong></div>' +
         '<div class="session-timer" id="elapsed">0:00</div>' +
       '</div>' +
-      warmup + exercises + cooldown +
+      avviso + warmup + exercises + cooldown +
       '<section class="card">' +
         '<h3>Note della sessione</h3>' +
         '<textarea id="session-note" rows="3" placeholder="Come è andata? La spalla destra si è fatta sentire?">' +
@@ -736,6 +750,7 @@
       var idx = Number(btn.getAttribute('data-set'));
       var row = state.active.entries[exId][idx];
       row.done = !row.done;
+      row.t = row.done ? new Date().toISOString() : null;
 
       // Segnare una serie completata senza ripetizioni non ha senso: se il
       // campo è vuoto lo riempiamo col valore basso del range previsto.

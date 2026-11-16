@@ -282,13 +282,23 @@
       }
     });
 
+    // Ogni serie spuntata porta l'ora in cui l'hai spuntata: la seduta finisce
+    // con l'ultima di quelle, non quando premi "Termina". Senza questo, una
+    // seduta lasciata aperta e chiusa due giorni dopo risultava lunga 48 ore.
+    var ultimaSerie = null;
+    Object.keys(s.active.entries).forEach(function (exId) {
+      s.active.entries[exId].forEach(function (r) {
+        if (r.done && r.t && (!ultimaSerie || r.t > ultimaSerie)) ultimaSerie = r.t;
+      });
+    });
+
     var log = {
       id: 'log-' + Date.now(),
       workoutId: s.active.workoutId,
       workoutName: workout.name,
       workoutFocus: workout.focus,
       startedAt: s.active.startedAt,
-      endedAt: new Date().toISOString(),
+      endedAt: ultimaSerie || new Date().toISOString(),
       unit: s.active.unit || s.settings.unit || 'kg',
       entries: entries,
       variant: variant,
@@ -347,9 +357,21 @@
     return n;
   }
 
+  // Oltre le quattro ore non è la durata di un allenamento ma di una seduta
+  // dimenticata aperta: meglio nessun dato che un dato falso.
+  var DURATA_MAX = 240;
+
   function durationMin(log) {
     if (!log.endedAt) return null;
-    return Math.round((new Date(log.endedAt) - new Date(log.startedAt)) / 60000);
+    var m = Math.round((new Date(log.endedAt) - new Date(log.startedAt)) / 60000);
+    return (m > 0 && m <= DURATA_MAX) ? m : null;
+  }
+
+  // Da quanto è aperta la seduta in corso, in minuti.
+  function activeAgeMin() {
+    var a = load().active;
+    if (!a) return 0;
+    return Math.round((Date.now() - new Date(a.startedAt).getTime()) / 60000);
   }
 
   // Epley. Sopra le 12 ripetizioni la stima perde senso, quindi la tagliamo.
@@ -513,6 +535,7 @@
     volumeOfLog: volumeOfLog,
     setsOfLog: setsOfLog,
     durationMin: durationMin,
+    activeAgeMin: activeAgeMin,
     estimate1RM: estimate1RM,
     volumeByGroup: volumeByGroup,
     progressFor: progressFor,
