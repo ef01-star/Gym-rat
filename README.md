@@ -51,28 +51,30 @@ doverle ridigitare, e finché non premi Salva lo storico resta com'era.
 
 ## Il programma
 
-Upper / Lower / Upper, tre sedute a settimana con almeno un giorno di stacco
-fra una e l'altra. Obiettivo ricomposizione: densità alta, recuperi corti sui
-complementari, coppie in superserie, ripetizioni fra 8 e 15.
+Upper / Lower / Upper, tre sedute a settimana. Obiettivo ipertrofia: volume
+alto sui gruppi grandi, recuperi pieni sui fondamentali, superserie solo sugli
+isolamenti piccoli dove servono a far stare la seduta nell'ora.
 
-- **U1 — Alta, spinta**: panca, rematore con appoggio, lat, shoulder press,
-  alzate e braccia in superserie
-- **L — Bassa**: squat, stacco rumeno, leg press, leg curl, affondi e calf
-  in superserie
-- **U2 — Alta, tirata**: pulley, panca inclinata, lat supina, chest press,
-  rematore e braccia in superserie
+- **L — Bassa** (20 serie): squat, stacco rumeno, leg press, leg curl, calf,
+  plank sui gomiti
+- **U1 — Alta A** (31 serie): panca con manubri, rematore con appoggio,
+  shoulder press, lat neutra, più spalle e braccia in superserie
+- **U2 — Alta B** (30 serie): trazioni supine, panca inclinata, pulley, chest
+  press ai cavi, più braccia e spalle in superserie
 
-Ogni seduta alta si apre con il lavoro di cuffia e scapole, che messo in fondo
-non veniva mai fatto. Le sedute pesano 20-26 serie l'una, circa un'ora, e si
-chiudono con 10-15 minuti di camminata più mobilità cervicale e toracica.
+Le due sedute alte sono entrambe complete, non una di spinta e una di tirata:
+così petto, schiena e spalle lavorano due volte a settimana invece di una. È
+quello che conta di più per l'ipertrofia, visto che la seduta bassa resta una.
+La bassa è prima nel giro perché è quella che si tende a saltare.
 
-La selezione tiene conto di due cose. La **spalla destra** operata alla cuffia
-dei rotatori e al sottospinato, che non dà più fastidio: il bilanciere è
-tornato sulla spinta orizzontale, ma la spinta verticale resta guidata o a
-presa neutra e non compare nulla dietro la nuca. E le **fitte fra le scapole**
-da lavoro al computer: Y raise in apertura per i trapezi bassi, tirata pesante
-con appoggio al petto invece che con il bilanciere libero, face pull, e
-mobilità cervicale nel defaticamento.
+Tre vincoli, tutti presi dalle note delle sedute vere. I **polsi**: niente
+carico sul polso in estensione, quindi manubri invece del bilanciere in panca,
+corda invece della barra al pushdown, curl a martello o EZ, plank sui gomiti.
+Le **scapole e i trapezi**: Y raise e face pull aprono le sedute alte, la
+tirata pesante resta con appoggio al petto, e il defaticamento tiene mobilità
+cervicale e toracica. Le **spalle**: la destra operata alla cuffia non dà più
+fastidio, la sinistra ne ha dato a settembre sulla spinta verticale, che
+infatti resta guidata.
 
 Le schede precedenti restano riconoscibili nello storico: ogni seduta archivia
 il nome del programma con cui è stata svolta, quindi cambiare scheda non

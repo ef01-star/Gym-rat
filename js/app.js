@@ -611,6 +611,20 @@
       '</section>' +
 
       '<section class="card callout">' +
+        '<h3>Polsi</h3>' +
+        '<p>Il fastidio ai polsi è arrivato a novembre, e con ogni probabilità viene dallo stesso ' +
+        'posto delle scapole: la tastiera. Quello che lo peggiora in palestra è il polso tenuto in ' +
+        '<strong>estensione sotto carico</strong>, cioè piegato all\'indietro mentre spinge.</p>' +
+        '<p>Per questo la panca parte dai manubri invece che dal bilanciere, il pushdown si fa con ' +
+        'la <strong>corda</strong> e non con la barra dritta, i curl sono a martello o con i manubri ' +
+        '(mai bilanciere dritto: semmai l\'EZ), e il plank si fa <strong>sui gomiti</strong>. Sullo ' +
+        'squat tieni la presa larga e i gomiti sotto il bilanciere: il peso va sui trapezi, non sulle mani.</p>' +
+        '<p class="muted">Vale lo stesso discorso delle scapole: se non passa, falli vedere. Polsi e ' +
+        'zona fra le scapole che si irritano a distanza di due mesi, entrambi dal lavoro al computer, ' +
+        'sono un problema di postazione prima che di palestra.</p>' +
+      '</section>' +
+
+      '<section class="card callout">' +
         '<h3>Scapole, trapezi e lavoro al computer</h3>' +
         '<p>Stare al computer tiene i trapezi alti contratti e i trapezi bassi spenti: è il quadro ' +
         'tipico delle fitte fra le scapole. La scheda lo affronta in tre punti. Le ' +
