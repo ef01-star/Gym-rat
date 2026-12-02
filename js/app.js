@@ -594,18 +594,42 @@
     }).join('');
 
     return '<h2 class="view-title">Il programma</h2>' +
-      '<p class="view-sub">Full body A/B/C, tre sedute a settimana con almeno un giorno di stacco fra una e l\'altra ' +
-      '(per esempio lunedì, mercoledì, venerdì). Ogni seduta tocca tutto il corpo: se salti un giorno non perdi un gruppo muscolare.</p>' +
+      '<p class="view-sub">Upper / Lower / Upper, tre sedute a settimana con almeno un giorno di stacco ' +
+      'fra una e l\'altra (per esempio lunedì, mercoledì, venerdì). Le due sedute alte sono entrambe ' +
+      'complete, non una di spinta e una di tirata: petto, schiena e spalle lavorano due volte.</p>' +
 
       '<section class="card callout">' +
-        '<h3>Spalla destra</h3>' +
+        '<h3>Cosa è cambiato, e perché</h3>' +
+        '<p>Metà dei movimenti è nuova. Non per cambiare: perché gli stessi quindici esercizi giravano ' +
+        'da agosto, e perché diversi di quelli vecchi erano scelte fatte prima che venissero fuori i ' +
+        'polsi e le scapole.</p>' +
+        '<p>Le sostituzioni grosse sono tre. L\'<strong>hack squat</strong> prende il posto dello squat: ' +
+        'la macchina regge il peso al posto tuo, quindi niente bilanciere sui trapezi e niente carico ' +
+        'sui polsi. Il <strong>seal row</strong> prende il posto del rematore: è l\'unica tirata pesante ' +
+        'in cui il busto non regge niente, e reggere il busto flesso sotto carico è ciò che ti affatica ' +
+        'fra le scapole. Il <strong>crunch ai cavi</strong> prende il posto del plank: è l\'unico ' +
+        'addominale che puoi caricare progressivamente, e per l\'ipertrofia serve quello.</p>' +
+        '<p>Poi entrano cinque cose che non avevi mai: <strong>leg extension</strong> (l\'unico modo di ' +
+        'caricare il quadricipite senza anca e schiena), <strong>pec deck inversa</strong> (deltoidi ' +
+        'posteriori e romboidi, cioè i muscoli che tengono indietro le spalle mentre sei alla tastiera), ' +
+        '<strong>croci ai cavi</strong> (il primo isolamento per il petto: finora avevi solo spinte), ' +
+        '<strong>pullover ai cavi</strong> (dorsale senza che le braccia si stanchino prima) e ' +
+        '<strong>calf in piedi</strong> (a ginocchio teso lavora il gastrocnemio, non il soleo).</p>' +
+        '<p class="muted">Niente di quello che hai già fatto è sparito: ogni movimento uscito è ' +
+        'rimasto come alternativa, con il suo storico, a un tap di distanza.</p>' +
+      '</section>' +
+
+      '<section class="card callout">' +
+        '<h3>Spalle</h3>' +
         '<p>A fine settembre è comparso un fastidio alla <strong>spalla sinistra</strong> sulla spinta ' +
         'verticale, e hai fatto bene ad abbassare il carico invece di insistere. Le note degli esercizi ' +
         'con il badge valgono da entrambi i lati, non solo a destra.</p>' +
-        '<p>La cuffia operata a destra non dà più fastidio da agosto, quindi il bilanciere torna sulla spinta ' +
-        'orizzontale e le alzate laterali arrivano all\'altezza della spalla. Restano le cose che ' +
-        'hanno funzionato: lavoro di cuffia in apertura di ogni seduta alta, spinta verticale guidata ' +
-        'o a presa neutra, niente dietro la nuca. Gli esercizi segnati ' +
+        '<p>La cuffia operata a destra non dà più fastidio da agosto, quindi il bilanciere resta ' +
+        'disponibile sulla spinta orizzontale e le alzate laterali arrivano all\'altezza della spalla. ' +
+        'Restano le cose che hanno funzionato: lavoro di cuffia in apertura di ogni seduta alta, spinta ' +
+        'verticale guidata o a presa neutra, niente dietro la nuca. Nuovo in questa scheda: le alzate ' +
+        'laterali si fanno <strong>un braccio per volta al cavo</strong>, così il destro non si trascina ' +
+        'dietro il sinistro e la tensione c\'è anche in basso. Gli esercizi segnati ' +
         '<span class="badge badge-warn">occhio alla spalla</span> sono quelli da valutare seduta per seduta: ' +
         'se il fastidio torna, ogni slot ha un\'alternativa a un tap di distanza.</p>' +
       '</section>' +
@@ -615,10 +639,11 @@
         '<p>Il fastidio ai polsi è arrivato a novembre, e con ogni probabilità viene dallo stesso ' +
         'posto delle scapole: la tastiera. Quello che lo peggiora in palestra è il polso tenuto in ' +
         '<strong>estensione sotto carico</strong>, cioè piegato all\'indietro mentre spinge.</p>' +
-        '<p>Per questo la panca parte dai manubri invece che dal bilanciere, il pushdown si fa con ' +
-        'la <strong>corda</strong> e non con la barra dritta, i curl sono a martello o con i manubri ' +
-        '(mai bilanciere dritto: semmai l\'EZ), e il plank si fa <strong>sui gomiti</strong>. Sullo ' +
-        'squat tieni la presa larga e i gomiti sotto il bilanciere: il peso va sui trapezi, non sulle mani.</p>' +
+        '<p>Per questo lo squat principale è l\'<strong>hack squat</strong>, dove le mani non reggono ' +
+        'niente; la panca parte dai manubri invece che dal bilanciere; il pushdown si fa con la ' +
+        '<strong>corda</strong> e non con la barra dritta; i curl sono a martello, inclinati o con l\'EZ ' +
+        '(mai bilanciere dritto); e il core si fa <strong>in ginocchio ai cavi</strong>, dove i polsi ' +
+        'non toccano terra. Se fai il plank, sui gomiti.</p>' +
         '<p class="muted">Vale lo stesso discorso delle scapole: se non passa, falli vedere. Polsi e ' +
         'zona fra le scapole che si irritano a distanza di due mesi, entrambi dal lavoro al computer, ' +
         'sono un problema di postazione prima che di palestra.</p>' +
@@ -627,11 +652,13 @@
       '<section class="card callout">' +
         '<h3>Scapole, trapezi e lavoro al computer</h3>' +
         '<p>Stare al computer tiene i trapezi alti contratti e i trapezi bassi spenti: è il quadro ' +
-        'tipico delle fitte fra le scapole. La scheda lo affronta in tre punti. Le ' +
-        '<strong>Y raise</strong> aprono la seduta di spinta e riattivano i trapezi bassi. La tirata ' +
-        'orizzontale pesante si fa con l\'<strong>appoggio al petto</strong> invece che con il bilanciere ' +
-        'libero, perché reggere il busto flesso sotto carico è proprio ciò che affatica quella zona. ' +
-        'Il <strong>face pull</strong> apre la seduta di tirata.</p>' +
+        'tipico delle fitte fra le scapole. La scheda lo affronta in quattro punti. La ' +
+        '<strong>pec deck inversa</strong> apre la seduta di spinta e allena direttamente i deltoidi ' +
+        'posteriori e i romboidi, che è la cosa più diretta che puoi fare per quella zona. Il ' +
+        '<strong>seal row</strong> sostituisce il rematore perché sdraiato a pancia in giù il busto ' +
+        'non regge niente. Il <strong>face pull</strong> apre la seduta di tirata, e le ' +
+        '<strong>Y raise</strong> per i trapezi bassi restano disponibili come alternativa. Niente ' +
+        'scrollate e niente bilanciere sulla schiena.</p>' +
         '<p>Nel defaticamento ci sono chin tuck ed estensione toracica: contro le fitte servono più ' +
         'della palestra, ma vanno fatti spesso, non solo in palestra.</p>' +
         '<p class="muted">Una cosa da dire chiaramente: fitte ricorrenti e la sensazione di dover ' +
