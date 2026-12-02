@@ -59,7 +59,7 @@
           sets: 4, reps: '6-10', restSec: 180,
           shoulder: 'caution',
           alts: [
-            { id: 'hack-squat', name: 'Hack squat', equipment: 'macchine' }
+            { id: 'hack-squat', name: 'Hack squat', equipment: 'macchine', note: "Schienale inclinato, piedi a metà pedana. La macchina ti toglie l'equilibrio dal conto, quindi spingi più carico che nello squat libero: sono due storici separati proprio per questo, non confrontarli." }
           ],
           note: 'Prima in scheda perché è la seduta che salti più spesso, e questo è l\'esercizio che non puoi permetterti di perdere: in due mesi l\'hai fatto due volte. 3-4 serie di avvicinamento non vanno registrate. Per i polsi: presa larga e gomiti sotto il bilanciere, il peso sta sui trapezi e non sulle mani. Se il polso tira lo stesso, hack squat.'
         },
@@ -71,7 +71,7 @@
           sets: 4, reps: '8-12', restSec: 150,
           shoulder: 'safe',
           alts: [
-            { id: 'stacco-rumeno-bilanciere', name: 'Stacco rumeno con bilanciere', equipment: 'bilanciere' }
+            { id: 'stacco-rumeno-bilanciere', name: 'Stacco rumeno con bilanciere', equipment: 'bilanciere', note: "Bilanciere a contatto con le cosce per tutta la discesa, presa alla larghezza delle spalle, dorso neutro. A questi carichi il limite diventa la presa prima dei femorali: se ti molla usa le fascette, non accorciare l'escursione." }
           ],
           note: 'Manubri vicini alle gambe, ginocchia morbide. Sei a 100 lb l\'uno e li chiudi: a questi carichi il bilanciere è più comodo da reggere, e sul polso è uguale perché la presa è neutra in entrambi i casi.'
         },
@@ -83,7 +83,7 @@
           sets: 3, reps: '10-15', restSec: 120,
           shoulder: 'safe',
           alts: [
-            { id: 'goblet-squat', name: 'Goblet squat con manubrio', equipment: 'manubri' }
+            { id: 'goblet-squat', name: 'Goblet squat con manubrio', equipment: 'manubri', note: "Manubrio appoggiato al petto, gomiti dentro, scendi finché la schiena resta neutra. È più un richiamo tecnico che un esercizio di carico: quello che reggi davanti è una frazione di quello che spingi alla leg press." }
           ],
           note: 'Sei fermo a 410 × 10 da settembre e le chiudi tutte e tre: sali a 430. Qui il range è alto apposta, è volume per i quadricipiti dopo lo squat.'
         },
@@ -95,7 +95,7 @@
           sets: 3, reps: '10-15', restSec: 90,
           shoulder: 'safe',
           alts: [
-            { id: 'nordic-curl', name: 'Nordic curl assistito', equipment: 'corpo libero' }
+            { id: 'nordic-curl', name: 'Nordic curl assistito', equipment: 'corpo libero', note: "In ginocchio con le caviglie bloccate, scendi in avanti il più lento possibile e risali aiutandoti con una spinta delle mani. Registra le ripetizioni e lascia il carico a 0." }
           ],
           note: 'Hai chiuso 120 × 12 su tutte e tre il 30 ottobre: sali allo scatto successivo. Fase negativa lenta, 3 secondi.'
         },
@@ -107,8 +107,8 @@
           sets: 4, reps: '12-15', restSec: 60,
           shoulder: 'safe',
           alts: [
-            { id: 'calf-rack', name: 'Calf raise al rack con bilanciere', equipment: 'bilanciere', shoulder: 'caution' },
-            { id: 'calf-manubrio', name: 'Calf raise in piedi con manubrio', equipment: 'manubri' }
+            { id: 'calf-rack', name: 'Calf raise al rack con bilanciere', equipment: 'bilanciere', shoulder: 'caution', note: "In piedi al rack col bilanciere sulle spalle e ginocchio teso: così lavora il gastrocnemio invece del soleo. Per i polsi, presa larga e peso sui trapezi." },
+            { id: 'calf-manubrio', name: 'Calf raise in piedi con manubrio', equipment: 'manubri', note: "In piedi su un rialzo, un manubrio in una mano e l'altra al muro per l'equilibrio. Un lato per volta, escursione piena sotto e sopra." }
           ],
           note: 'Sei passato da 50 a 90 lb fra settembre e ottobre: se è un\'altra macchina scegli la variante giusta, altrimenti il grafico mescola due cose. Pausa di 1 secondo in alto e in basso.'
         },
@@ -121,7 +121,7 @@
           shoulder: 'safe',
           alts: [
             { id: 'pallof', name: 'Pallof press', equipment: 'cavi' },
-            { id: 'dead-bug', name: 'Dead bug', equipment: 'corpo libero' }
+            { id: 'dead-bug', name: 'Dead bug', equipment: 'corpo libero', note: "Supino, zona lombare schiacciata a terra per tutto il movimento: allunghi braccio e gamba opposti e torni. Se la schiena si stacca hai perso il punto. Registra le ripetizioni per lato e lascia il carico a 0." }
           ],
           note: 'Sui gomiti, non sulle mani: con i polsi irritati l\'appoggio a terra in estensione è una delle cose peggiori. Registra i secondi nel campo ripetizioni e lascia il carico a 0.'
         }
@@ -140,7 +140,7 @@
           sets: 2, reps: '15 per lato', restSec: 45,
           shoulder: 'rehab',
           alts: [
-            { id: 'extrarotazioni-elastico', name: 'Extrarotazioni con elastico', equipment: 'corpo libero', shoulder: 'rehab' }
+            { id: 'extrarotazioni-elastico', name: 'Extrarotazioni con elastico', equipment: 'corpo libero', shoulder: 'rehab', note: "Elastico ancorato all'altezza del gomito, gomito bloccato al fianco, ruoti l'avambraccio verso l'esterno. L'elastico dà più tensione a fine movimento del cavo: fermati un secondo nel punto più lontano." }
           ],
           note: 'Attiva la cuffia prima di caricare. Gomito bloccato al fianco, movimento lento, carico basso.'
         },
@@ -152,8 +152,8 @@
           sets: 3, reps: '12-15', restSec: 45,
           shoulder: 'rehab',
           alts: [
-            { id: 'scapular-pull', name: 'Scapular pull-down alla lat machine', equipment: 'cavi' },
-            { id: 'wall-slide', name: 'Wall slide al muro', equipment: 'corpo libero' }
+            { id: 'scapular-pull', name: 'Scapular pull-down alla lat machine', equipment: 'cavi', note: "Alla lat machine a braccia tese: i gomiti non si piegano, abbassi solo le scapole di pochi centimetri. Sembra che non succeda niente ed è esattamente il punto, perché isola i trapezi bassi." },
+            { id: 'wall-slide', name: 'Wall slide al muro', equipment: 'corpo libero', note: "Avambracci al muro, fai scorrere le braccia verso l'alto tenendo polsi e gomiti sempre in contatto. Quando il contatto si perde sei al limite: fermati lì, non barare inarcando la schiena." }
           ],
           note: 'Salita a 3 serie perché le fitte fra le scapole ci sono ancora. Pancia in giù su panca a 30°, braccia a Y, pollici in alto. Carico basso: conta sentire le scapole scendere, non alzare peso. Sei a 17,5 lb e le chiudi, quindi puoi salire piano.'
         },
@@ -166,7 +166,7 @@
           shoulder: 'caution',
           alts: [
             { id: 'panca-bilanciere', name: 'Panca piana con bilanciere', equipment: 'bilanciere', shoulder: 'caution', note: 'Il bilanciere tiene il polso in estensione sotto carico. Con i polsi irritati usalo solo se non danno fastidio, polso impilato sull\'avambraccio e presa salda.' },
-            { id: 'chest-press-macchina', name: 'Chest press a macchina', equipment: 'macchine' }
+            { id: 'chest-press-macchina', name: 'Chest press a macchina', equipment: 'macchine', note: "Regola il sedile in modo che le maniglie partano all'altezza dello sterno. Traiettoria guidata: è la spinta più gentile che hai per spalle e polsi, ed è lo slot da usare nei periodi in cui danno fastidio." }
           ],
           note: 'I manubri diventano la scelta principale: con i polsi irritati la presa libera ti lascia ruotare l\'avambraccio invece di bloccarlo. Sei a 70 lb da cinque settimane senza chiuderle (70×10, 10, 6): resta lì finché non fai 4 serie piene, poi 75.'
         },
@@ -178,8 +178,8 @@
           sets: 4, reps: '8-12', restSec: 120,
           shoulder: 'safe',
           alts: [
-            { id: 'rematore-tbar', name: 'Rematore a T-bar', equipment: 'bilanciere' },
-            { id: 'rematore-bilanciere', name: 'Rematore con bilanciere', equipment: 'bilanciere' }
+            { id: 'rematore-tbar', name: 'Rematore a T-bar', equipment: 'bilanciere', note: "Bilanciere incastrato a un'estremità, carico solo sull'altra. A parità di sforzo il numero sul disco è molto più basso che a macchina: è normale, e per questo ha uno storico suo." },
+            { id: 'rematore-bilanciere', name: 'Rematore con bilanciere', equipment: 'bilanciere', note: "Busto intorno ai 45°, schiena neutra, tiri verso l'ombelico e non verso il petto. Reggere il busto flesso sotto carico è proprio ciò che ti affatica fra le scapole: tienilo per i periodi in cui quella zona sta bene." }
           ],
           note: 'Con appoggio al petto: reggere il busto flesso sotto carico è proprio ciò che affatica la zona fra le scapole. Sei a 230 e non le chiudi (10, 10, 8): tieni il carico e pulisci l\'esecuzione, petto sempre in appoggio e niente slancio.'
         },
@@ -192,7 +192,7 @@
           shoulder: 'caution',
           alts: [
             { id: 'lento-manubri-neutro', name: 'Lento avanti con manubri, presa neutra', equipment: 'manubri', shoulder: 'caution', note: 'Seduto con schienale, presa a martello. Carico del singolo manubrio: non si confronta con quello della macchina.' },
-            { id: 'panca-inclinata-45', name: 'Panca inclinata 45° con manubri', equipment: 'manubri', shoulder: 'caution' }
+            { id: 'panca-inclinata-45', name: 'Panca inclinata 45° con manubri', equipment: 'manubri', shoulder: 'caution', note: "Schienale alto, presa neutra: una via di mezzo fra spinta orizzontale e verticale, che carica la spalla meno del lento avanti. Carico del singolo manubrio." }
           ],
           note: 'Guidata e con schienale: la spinta verticale più gentile per le spalle e per i polsi. Hai chiuso 110 × 12 su tutte e tre due volte di fila, quindi sali a 120. Il 3 novembre l\'hai saltata: se è stata la spalla sinistra, passa alla panca inclinata a 45° invece di togliere lo slot.'
         },
@@ -204,7 +204,7 @@
           sets: 3, reps: '8-12', restSec: 90,
           shoulder: 'safe',
           alts: [
-            { id: 'trazioni-assistite-neutra', name: 'Trazioni assistite presa neutra', equipment: 'macchine' }
+            { id: 'trazioni-assistite-neutra', name: 'Trazioni assistite presa neutra', equipment: 'macchine', note: "Presa stretta neutra. Attenzione al numero: qui è il contrappeso della macchina, quindi più è alto più sei assistito. È l'unico esercizio della scheda in cui un carico che scende è un progresso." }
           ],
           note: 'Presa stretta neutra, tira verso lo sterno, mai dietro la nuca. La presa neutra è anche la più gentile sul polso.'
         },
@@ -230,7 +230,7 @@
           shoulder: 'rehab',
           supersetWith: 'alzate-laterali',
           alts: [
-            { id: 'intrarotazioni-elastico', name: 'Intrarotazioni con elastico', equipment: 'corpo libero', shoulder: 'rehab' }
+            { id: 'intrarotazioni-elastico', name: 'Intrarotazioni con elastico', equipment: 'corpo libero', shoulder: 'rehab', note: "Elastico ancorato di lato all'altezza del fianco, gomito bloccato al fianco, porti l'avambraccio verso l'ombelico. Lento, senza usare il busto." }
           ],
           note: 'Gomito al fianco, avambraccio verso l\'ombelico. In superserie con le alzate.'
         },
@@ -241,14 +241,14 @@
           equipment: 'manubri',
           sets: 3, reps: '8-12', restSec: 60,
           shoulder: 'safe',
-          supersetWith: 'pushdown',
+          supersetWith: 'pushdown-corda',
           alts: [
-            { id: 'curl-martello-cavi', name: 'Curl a martello ai cavi con corda', equipment: 'cavi' }
+            { id: 'curl-martello-cavi', name: 'Curl a martello ai cavi con corda', equipment: 'cavi', note: "Corda al cavo basso, presa a martello, gomiti fermi al fianco. Tensione costante su tutto l'arco, cosa che con i manubri non hai nella parte alta." }
           ],
           note: 'La presa a martello è neutra, quindi è il curl che il polso tollera meglio. Carico del singolo manubrio. In superserie con il pushdown.'
         },
         {
-          id: 'pushdown',
+          id: 'pushdown-corda',
           name: 'Pushdown ai cavi con corda',
           group: 'braccia',
           equipment: 'cavi',
@@ -256,9 +256,10 @@
           shoulder: 'safe',
           supersetWith: 'curl-martello',
           alts: [
-            { id: 'french-press', name: 'French press con manubri', equipment: 'manubri', shoulder: 'caution' }
+            { id: 'pushdown', name: 'Pushdown ai cavi con barra', equipment: 'cavi', note: "Barra dritta: il polso resta in estensione sotto carico, ed è una delle cose che te li infiamma. Qui sta lo storico fino a 154 lb, che è tutto roba fatta con la barra." },
+            { id: 'french-press', name: 'French press con manubri', equipment: 'manubri', shoulder: 'caution', note: "Gomiti stretti e fermi, la spalla non si muove. Presa neutra sui manubri: fra le tre varianti è quella che carica meno il polso, ma chiede più controllo alla spalla." }
           ],
-          note: 'Con la corda, non con la barra dritta: la barra forza il polso in estensione sotto carico ed è una delle cose che te li infiamma. Gomiti fermi al fianco. Attenzione, sei passato da 88 a 154 lb in due settimane: se è un\'altra postazione, segnalo.'
+          note: 'Corda invece della barra per via dei polsi: la presa neutra lascia il polso allineato all\'avambraccio. È un attrezzo diverso dalla barra e parte da uno storico suo, quindi non aspettarti i numeri che facevi lì: comincia leggero e trova il carico.'
         }
       ]
     },
@@ -275,7 +276,7 @@
           sets: 2, reps: '15-20', restSec: 45,
           shoulder: 'rehab',
           alts: [
-            { id: 'face-pull-elastico', name: 'Face pull con elastico', equipment: 'corpo libero', shoulder: 'rehab' }
+            { id: 'face-pull-elastico', name: 'Face pull con elastico', equipment: 'corpo libero', shoulder: 'rehab', note: "Elastico ancorato all'altezza degli occhi, gomiti alti, chiudi portando i pollici all'indietro. Più leggero del cavo: alza le ripetizioni invece del carico." }
           ],
           note: 'Apre la seduta come le Y raise aprono l\'altra. Cavo all\'altezza degli occhi, gomiti alti, chiudi in extrarotazione. Sei a 77 e le chiudi: puoi salire.'
         },
@@ -287,7 +288,7 @@
           sets: 4, reps: '6-10', restSec: 120,
           shoulder: 'safe',
           alts: [
-            { id: 'trazioni-assistite-supina', name: 'Trazioni assistite presa supina', equipment: 'macchine' },
+            { id: 'trazioni-assistite-supina', name: 'Trazioni assistite presa supina', equipment: 'macchine', note: "Presa supina alla larghezza delle spalle. Il numero è il contrappeso: più scende, meno sei assistito. Da quando fai le trazioni libere questa serve per le serie di scarico, quando le ripetizioni a corpo libero finiscono." },
             { id: 'lat-neutra', name: 'Lat machine presa neutra' }
           ],
           note: 'L\'8 novembre hai fatto 8 ripetizioni a corpo libero per tre serie, senza assistenza: è il progresso più grosso di questi tre mesi, e adesso è un esercizio di forza vero, non più assistito. Quando chiudi 4 serie da 10, aggiungi peso con la cintura.'
@@ -300,8 +301,8 @@
           sets: 4, reps: '8-12', restSec: 120,
           shoulder: 'caution',
           alts: [
-            { id: 'chest-press-inclinata', name: 'Chest press inclinata a macchina', equipment: 'macchine' },
-            { id: 'chest-press-inclinata-cavi', name: 'Chest press inclinata ai cavi dal basso', equipment: 'cavi' }
+            { id: 'chest-press-inclinata', name: 'Chest press inclinata a macchina', equipment: 'macchine', note: "A macchina, schienale inclinato. Il numero è il carico totale della macchina, non per braccio: non si confronta con i manubri." },
+            { id: 'chest-press-inclinata-cavi', name: 'Chest press inclinata ai cavi dal basso', equipment: 'cavi', note: "Da seduto con i cavi che partono dal basso. Carichi più bassi e più graduabili della macchina, e tensione che resta anche in chiusura." }
           ],
           note: 'Inclinazione bassa, 30° bastano. Sulla macchina sei a 140 × 12, 12, 8 da tre sedute: chiudi la terza serie prima di salire. Carico per singolo manubrio quando usi quelli.'
         },
@@ -325,7 +326,7 @@
           sets: 3, reps: '12-15', restSec: 75,
           shoulder: 'caution',
           alts: [
-            { id: 'chest-press-macchina', name: 'Chest press a macchina', equipment: 'macchine' },
+            { id: 'chest-press-macchina', name: 'Chest press a macchina', equipment: 'macchine', note: "Regola il sedile in modo che le maniglie partano all'altezza dello sterno. Traiettoria guidata: è la spinta più gentile che hai per spalle e polsi, ed è lo slot da usare nei periodi in cui danno fastidio." },
             { id: 'panca-manubri', name: 'Panca piana con manubri', equipment: 'manubri' }
           ],
           note: 'Carico del singolo stack, non la somma dei due. L\'8 novembre è crollata (44×6, poi 36 e 32) dopo essere stata 44×12×3: era la quinta spinta della seduta. Ora arriva prima e con ripetizioni alte, quindi parti da 36 e risali.'
@@ -339,7 +340,7 @@
           shoulder: 'safe',
           supersetWith: 'curl-manubri',
           alts: [
-            { id: 'rematore-tbar', name: 'Rematore a T-bar', equipment: 'bilanciere' }
+            { id: 'rematore-tbar', name: 'Rematore a T-bar', equipment: 'bilanciere', note: "Bilanciere incastrato a un'estremità, carico solo sull'altra. A parità di sforzo il numero sul disco è molto più basso che a macchina: è normale, e per questo ha uno storico suo." }
           ],
           note: 'Appoggio su panca, carico del singolo manubrio. In superserie con il curl.'
         },
@@ -352,8 +353,8 @@
           shoulder: 'safe',
           supersetWith: 'rematore-manubrio',
           alts: [
-            { id: 'curl-ez', name: 'Curl con bilanciere EZ', equipment: 'bilanciere' },
-            { id: 'curl-cavi', name: 'Curl ai cavi', equipment: 'cavi' }
+            { id: 'curl-ez', name: 'Curl con bilanciere EZ', equipment: 'bilanciere', note: "Bilanciere EZ, presa sulle inclinazioni: è l'unico bilanciere che non forza il polso in supinazione piena, quindi è quello da usare se i polsi tirano. Gomiti fermi al fianco." },
+            { id: 'curl-cavi', name: 'Curl ai cavi', equipment: 'cavi', note: "Cavo basso, tensione costante su tutto l'arco. Con la barra dritta il polso resta bloccato in supinazione: se dà fastidio passa alla corda o ai manubri." }
           ],
           note: 'Con i manubri puoi ruotare il polso durante la salita invece di tenerlo bloccato in supinazione: è la versione che il polso tollera meglio dopo il martello. Se usi un bilanciere, che sia l\'EZ e mai quello dritto.'
         },
@@ -366,7 +367,8 @@
           shoulder: 'caution',
           supersetWith: 'alzate-cavo',
           alts: [
-            { id: 'pushdown', name: 'Pushdown ai cavi con corda', equipment: 'cavi' }
+            { id: 'pushdown-corda', name: 'Pushdown ai cavi con corda', equipment: 'cavi' },
+            { id: 'pushdown', name: 'Pushdown ai cavi con barra', equipment: 'cavi' }
           ],
           note: 'Gomiti stretti e fermi, la spalla resta ferma. Con i manubri a presa neutra il polso sta meglio che con la barra. In superserie con le alzate ai cavi.'
         },
@@ -391,7 +393,7 @@
           sets: 2, reps: '12 per lato', restSec: 45,
           shoulder: 'safe',
           alts: [
-            { id: 'plank-laterale', name: 'Plank laterale', equipment: 'corpo libero' }
+            { id: 'plank-laterale', name: 'Plank laterale', equipment: 'corpo libero', note: "Su un gomito, bacino alto e corpo allineato visto di lato. Registra i secondi per lato nel campo ripetizioni e lascia il carico a 0." }
           ],
           note: 'Antirotazione: il busto non deve girare. Prende il posto dell\'hollow hold, che non hai mai fatto nemmeno una volta su cinque.'
         }
