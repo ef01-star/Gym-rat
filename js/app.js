@@ -603,14 +603,16 @@
         '<p>Metà dei movimenti è nuova. Non per cambiare: perché gli stessi quindici esercizi giravano ' +
         'da agosto, e perché diversi di quelli vecchi erano scelte fatte prima che venissero fuori i ' +
         'polsi e le scapole.</p>' +
-        '<p>Le sostituzioni grosse sono tre. L\'<strong>hack squat</strong> prende il posto dello squat: ' +
-        'la macchina regge il peso al posto tuo, quindi niente bilanciere sui trapezi e niente carico ' +
-        'sui polsi. Il <strong>seal row</strong> prende il posto del rematore: è l\'unica tirata pesante ' +
+        '<p>Le sostituzioni grosse sono tre. L\'<strong>affondo inverso</strong> prende il posto dello ' +
+        'squat e della pressa come movimento principale: il piede davanti resta fermo, quindi lo stinco ' +
+        'resta verticale e il ginocchio non scivola oltre la punta, e le mani reggono solo due manubri ' +
+        'lungo i fianchi. Il <strong>seal row</strong> prende il posto del rematore: è l\'unica tirata pesante ' +
         'in cui il busto non regge niente, e reggere il busto flesso sotto carico è ciò che ti affatica ' +
         'fra le scapole. Il <strong>crunch ai cavi</strong> prende il posto del plank: è l\'unico ' +
         'addominale che puoi caricare progressivamente, e per l\'ipertrofia serve quello.</p>' +
-        '<p>Poi entrano cinque cose che non avevi mai: <strong>leg extension</strong> (l\'unico modo di ' +
-        'caricare il quadricipite senza anca e schiena), <strong>pec deck inversa</strong> (deltoidi ' +
+        '<p>Poi entrano sei cose che non avevi mai: <strong>leg extension</strong> (l\'unico modo di ' +
+        'caricare il quadricipite senza anca e schiena), <strong>iperestensione a 45°</strong> (la ' +
+        'chiusura d\'anca dell\'hip thrust, senza l\'hip thrust), <strong>pec deck inversa</strong> (deltoidi ' +
         'posteriori e romboidi, cioè i muscoli che tengono indietro le spalle mentre sei alla tastiera), ' +
         '<strong>croci ai cavi</strong> (il primo isolamento per il petto: finora avevi solo spinte), ' +
         '<strong>pullover ai cavi</strong> (dorsale senza che le braccia si stanchino prima) e ' +
@@ -635,12 +637,33 @@
       '</section>' +
 
       '<section class="card callout">' +
+        '<h3>Ginocchia</h3>' +
+        '<p>La pressa a 45° ti fa male alle ginocchia tutte le volte, e non è un caso: è la macchina ' +
+        'che toglie di mezzo l\'equilibrio e ti lascia arrivare molto più in basso di quanto arriveresti ' +
+        'da solo, con il ginocchio piegato al massimo e il carico che continua a spingere. Il punto ' +
+        'critico sono gli ultimi centimetri, quelli in cui il bacino si stacca dallo schienale e si ' +
+        'arrotola.</p>' +
+        '<p>Per questo il movimento principale non è più una macchina: l\'<strong>affondo inverso</strong> ' +
+        'ti lascia decidere tu dove fermarti, e con il piede davanti fermo lo stinco resta quasi ' +
+        'verticale. La pressa resta disponibile, ma con un montaggio diverso: <strong>piedi più alti e ' +
+        'più larghi</strong>, punte in fuori, e ti fermi appena prima che il sedere si stacchi dallo ' +
+        'schienale.</p>' +
+        '<p class="muted">Regola generale per tutta la seduta bassa: se un tratto del movimento pinza, ' +
+        'togli quel tratto invece di togliere carico. Un ginocchio che fa male sempre nello stesso punto ' +
+        'è un\'informazione, non un limite: dimmi dove fa male e in quale momento e scelgo gli esercizi ' +
+        'di conseguenza, perché male davanti alla rotula e male sul tendine sotto la rotula vogliono ' +
+        'esercizi opposti. Se succede anche fuori dalla palestra — scale, bici, stare seduto a lungo — ' +
+        'vale una visita.</p>' +
+      '</section>' +
+
+      '<section class="card callout">' +
         '<h3>Polsi</h3>' +
         '<p>Il fastidio ai polsi è arrivato a novembre, e con ogni probabilità viene dallo stesso ' +
         'posto delle scapole: la tastiera. Quello che lo peggiora in palestra è il polso tenuto in ' +
         '<strong>estensione sotto carico</strong>, cioè piegato all\'indietro mentre spinge.</p>' +
-        '<p>Per questo lo squat principale è l\'<strong>hack squat</strong>, dove le mani non reggono ' +
-        'niente; la panca parte dai manubri invece che dal bilanciere; il pushdown si fa con la ' +
+        '<p>Per questo il movimento principale per le gambe è l\'<strong>affondo inverso</strong>, dove ' +
+        'le mani reggono solo due manubri lungo i fianchi e il polso resta dritto; la panca parte dai ' +
+        'manubri invece che dal bilanciere; il pushdown si fa con la ' +
         '<strong>corda</strong> e non con la barra dritta; i curl sono a martello, inclinati o con l\'EZ ' +
         '(mai bilanciere dritto); e il core si fa <strong>in ginocchio ai cavi</strong>, dove i polsi ' +
         'non toccano terra. Se fai il plank, sui gomiti.</p>' +
@@ -666,6 +689,22 @@
         'e scrocchiare dà sollievo per minuti senza cambiare la causa. Se continua, falla vedere a un ' +
         'fisioterapista: sono cose che si sistemano in fretta se prese per tempo. Nel frattempo, ' +
         'alzati dalla scrivania ogni ora e fai 10 band pull-apart.</p>' +
+      '</section>' +
+
+      '<section class="card callout">' +
+        '<h3>Perché le sedute alte sono miste e non spinta / tirata</h3>' +
+        '<p>Con <strong>tre sedute a settimana</strong>, dividere in spinta / tirata / gambe vuol dire ' +
+        'allenare ogni muscolo <strong>una volta sola</strong> a settimana. Così come sono adesso, petto, ' +
+        'schiena e spalle li alleni <strong>due volte</strong>. A parità di serie totali, due stimoli a ' +
+        'settimana rendono più di uno: non perché il muscolo "vada colpito spesso", ma perché le serie ' +
+        'utili in una singola seduta finiscono prima di quanto credi — intorno alla decima per gruppo ' +
+        'muscolare il resto aggiunge stanchezza più che stimolo. Spalmarle su due giorni le rende tutte.</p>' +
+        '<p>Spinta / tirata / gambe diventa la scelta giusta quando le sedute sono quattro o cinque, ' +
+        'perché allora ogni metà torna due volte. Se arrivi a quattro sedute fisse, la riorganizzo: ' +
+        'alta / bassa / alta / bassa, che a quel punto batte anche il PPL.</p>' +
+        '<p class="muted">Dentro la singola seduta invece l\'alternanza spinta-tirata è voluta: mentre ' +
+        'spingi recuperi per la tirata e viceversa, quindi fai lo stesso lavoro in meno tempo senza ' +
+        'accorciare i recuperi veri. Non è disordine, è il modo di far stare dieci slot nell\'ora.</p>' +
       '</section>' +
 
       '<section class="card">' +

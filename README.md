@@ -55,9 +55,9 @@ Upper / Lower / Upper, tre sedute a settimana. Obiettivo ipertrofia: volume
 alto sui gruppi grandi, recuperi pieni sui fondamentali, superserie solo sugli
 isolamenti piccoli dove servono a far stare la seduta nell'ora.
 
-- **L — Bassa** (23 serie): hack squat, stacco rumeno con manubri, leg
-  extension, leg curl sdraiato, hip thrust a macchina, calf in piedi, crunch ai
-  cavi
+- **L — Bassa** (23 serie): affondo inverso con manubri, stacco rumeno con
+  manubri, leg extension, leg curl sdraiato, iperestensione a 45°, calf in
+  piedi, crunch ai cavi
 - **U1 — Alta A** (32 serie): panca con manubri, seal row, trazioni neutre,
   shoulder press, pec deck inversa, più spalle e braccia in superserie
 - **U2 — Alta B** (27 serie): trazioni supine, panca inclinata, pullover ai
@@ -69,21 +69,27 @@ quello che conta di più per l'ipertrofia, visto che la seduta bassa resta una.
 La bassa è prima nel giro perché è quella che si tende a saltare.
 
 Tre vincoli, tutti presi dalle note delle sedute vere. I **polsi**: niente
-carico sul polso in estensione, quindi hack squat al posto dello squat con
+carico sul polso in estensione, quindi affondo inverso al posto dello squat con
 bilanciere, manubri in panca, corda invece della barra al pushdown, curl a
 martello, inclinato o EZ, core in ginocchio ai cavi. Le **scapole e i
 trapezi**: pec deck inversa e face pull aprono le sedute alte, la tirata
 pesante è il seal row dove il busto non regge niente, e il defaticamento tiene
 mobilità cervicale e toracica. Le **spalle**: la destra operata alla cuffia non
 dà più fastidio, la sinistra ne ha dato a settembre sulla spinta verticale, che
-infatti resta guidata.
+infatti resta guidata. Si è aggiunto un quarto vincolo: le **ginocchia**, che
+fanno male sulla pressa a 45°, per cui il movimento principale per le gambe non
+è più una macchina e la profondità la decide lui.
 
 Metà dei movimenti è cambiata rispetto alla scheda di novembre. Fuori dai posti
 da titolare — ma tutti ancora disponibili come alternativa, con il loro storico
-— squat con bilanciere, leg press, rematore con appoggio e plank. Dentro, oltre
-alle tre sostituzioni sopra, cinque movimenti mai fatti prima: leg extension,
-pec deck inversa, croci ai cavi, pullover ai cavi a braccia tese e calf in
-piedi.
+— squat con bilanciere, pressa a 45°, rematore con appoggio e plank. Dentro,
+sei movimenti mai fatti prima: leg extension, iperestensione a 45°, pec deck
+inversa, croci ai cavi, pullover ai cavi a braccia tese e calf in piedi.
+
+Le due sedute alte sono miste di proposito e non divise in spinta e tirata: con
+tre sedute a settimana un PPL allenerebbe ogni muscolo una volta sola, mentre
+così petto, schiena e spalle tornano due volte. Il PPL ha senso da quattro
+sedute in su.
 
 Ogni slot elenca due o tre attrezzi per lo stesso movimento, così una macchina
 occupata non blocca la seduta, e ogni attrezzo tiene uno storico separato.
