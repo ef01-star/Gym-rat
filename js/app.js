@@ -638,22 +638,32 @@
 
       '<section class="card callout">' +
         '<h3>Ginocchia</h3>' +
-        '<p>La pressa a 45° ti fa male alle ginocchia tutte le volte, e non è un caso: è la macchina ' +
-        'che toglie di mezzo l\'equilibrio e ti lascia arrivare molto più in basso di quanto arriveresti ' +
-        'da solo, con il ginocchio piegato al massimo e il carico che continua a spingere. Il punto ' +
-        'critico sono gli ultimi centimetri, quelli in cui il bacino si stacca dallo schienale e si ' +
-        'arrotola.</p>' +
+        '<p>Il dato importante è che il ginocchio ti fa male <strong>solo sulla pressa a 45°</strong> e ' +
+        'su nient\'altro: non sugli altri esercizi, non sulle scale, mai nella vita normale. Quindi non ' +
+        'è un problema di ginocchia, è un problema di quella macchina. Non c\'è niente da curare e ' +
+        'niente da far vedere: c\'è una macchina da sistemare o da lasciare stare.</p>' +
+        '<p>Perché proprio quella. Sulla pressa la schiena e il bacino sono bloccati contro lo schienale, ' +
+        'quindi <strong>l\'unica articolazione libera di assorbire la discesa è il ginocchio</strong>. ' +
+        'In uno squat o in un affondo la profondità se la dividono anca, ginocchio e caviglia, e il busto ' +
+        'si inclina; sulla pressa no, scende tutto sul ginocchio. In più il carico non molla mai: in ' +
+        'fondo, dove la rotula è schiacciata più forte contro il femore, la macchina continua a spingere ' +
+        'uguale.</p>' +
+        '<p>La tua intuizione sul piede è vicina, ma il colpevole non è l\'inclinazione della pedana: è ' +
+        '<strong>dove appoggi il piede sopra</strong>. Con il piede basso sulla pedana il tallone è ' +
+        'inchiodato lì e il ginocchio deve avanzare parecchio per farti scendere, ed è quell\'avanzamento ' +
+        'a far salire la pressione dietro la rotula. Con il piede più alto la stessa profondità se la ' +
+        'prende l\'anca.</p>' +
         '<p>Per questo il movimento principale non è più una macchina: l\'<strong>affondo inverso</strong> ' +
         'ti lascia decidere tu dove fermarti, e con il piede davanti fermo lo stinco resta quasi ' +
-        'verticale. La pressa resta disponibile, ma con un montaggio diverso: <strong>piedi più alti e ' +
-        'più larghi</strong>, punte in fuori, e ti fermi appena prima che il sedere si stacchi dallo ' +
-        'schienale.</p>' +
-        '<p class="muted">Regola generale per tutta la seduta bassa: se un tratto del movimento pinza, ' +
-        'togli quel tratto invece di togliere carico. Un ginocchio che fa male sempre nello stesso punto ' +
-        'è un\'informazione, non un limite: dimmi dove fa male e in quale momento e scelgo gli esercizi ' +
-        'di conseguenza, perché male davanti alla rotula e male sul tendine sotto la rotula vogliono ' +
-        'esercizi opposti. Se succede anche fuori dalla palestra — scale, bici, stare seduto a lungo — ' +
-        'vale una visita.</p>' +
+        'verticale. La pressa resta nello stesso slot, perché è dove puoi caricare di più, ma provala ' +
+        'una volta così: <strong>piede un palmo più in alto e più largo</strong> del solito, punte ' +
+        'leggermente in fuori, e <strong>fermati a cosce ad angolo retto</strong>, molto prima del fondo. ' +
+        'Niente blocco delle ginocchia in cima.</p>' +
+        '<p class="muted">Se montata così la fitta non arriva, tienila e aumenta la profondità di poco ' +
+        'per volta finché non trovi il punto in cui ricompare: quello è il tuo limite, e ci stai sotto. ' +
+        'Se arriva lo stesso, lascia perdere la pressa per sempre senza rimpianti — non ti manca niente, ' +
+        'le gambe le alleni con tutto il resto. Una macchina su venti che dà fastidio non è un problema, ' +
+        'è una macchina che non fa per te.</p>' +
       '</section>' +
 
       '<section class="card callout">' +

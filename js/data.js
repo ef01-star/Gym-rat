@@ -56,12 +56,12 @@
           sets: 3, reps: '8-12 per gamba', restSec: 120,
           shoulder: 'safe',
           alts: [
-            { id: 'leg-press', name: 'Pressa a 45\u00b0', equipment: 'macchine', note: "Se la usi, cambia il montaggio rispetto a come la fai di solito: piedi pi\u00f9 alti sulla pedana e pi\u00f9 larghi, punte leggermente in fuori, e ginocchia che seguono la direzione delle punte senza chiudersi verso l'interno. Scendi solo fino al punto in cui il bacino resta appoggiato: appena il sedere si arrotola via dallo schienale sei troppo gi\u00f9, ed \u00e8 l\u00ec che il ginocchio prende tutto. Non bloccare le ginocchia in cima e non lasciarti scendere di colpo." },
-            { id: 'split-squat-bulgaro', name: 'Split squat bulgaro', equipment: 'manubri', note: "Piede dietro su una panca, piede avanti abbastanza lontano da poter scendere con lo stinco quasi verticale. Pi\u00f9 avanti metti il piede, pi\u00f9 lavoro va su gluteo e femorale e meno sul ginocchio. Scendi finch\u00e9 il ginocchio dietro sfiora terra." },
-            { id: 'affondi', name: 'Affondi in camminata con manubri', equipment: 'manubri', note: "Passo in avanti, scendi, ti rialzi portando avanti l'altra gamba. Camminando il ginocchio davanti assorbe anche la frenata del passo, quindi carica pi\u00f9 dell'affondo indietro: usalo nei periodi in cui le ginocchia stanno bene." },
-            { id: 'squat', name: 'Squat con bilanciere', equipment: 'bilanciere', shoulder: 'caution', note: "Bilanciere sulla mensola dei trapezi, mai alto sul collo, presa larga e gomiti sotto. Scendi finch\u00e9 il bacino non comincia a retrovertersi. \u00c8 il movimento pi\u00f9 completo che hai, ma ti chiede di reggere il bilanciere con le mani e la schiena: nei periodi in cui polsi o zona interscapolare danno fastidio, non \u00e8 il posto giusto dove insistere." }
+            { id: 'leg-press', name: 'Pressa a 45°', equipment: 'macchine', note: "È l'unica cosa che ti fa male al ginocchio, quindi è un problema di montaggio, non tuo. Provala così: piede un palmo più in alto sulla pedana e più largo del solito, punte leggermente in fuori, ginocchia che seguono la direzione delle punte senza chiudersi verso l'interno. Scendi solo fino a cosce ad angolo retto, molto prima del fondo, e non bloccare le ginocchia in cima. Se così la fitta non arriva, aumenta la profondità di pochissimo a seduta finché non trovi il punto in cui ricompare, e stai sotto quel punto. Se arriva comunque, lascia perdere questa macchina: il lavoro lo copri con gli altri slot." },
+            { id: 'split-squat-bulgaro', name: 'Split squat bulgaro', equipment: 'manubri', note: "Piede dietro su una panca, piede avanti abbastanza lontano da poter scendere con lo stinco quasi verticale. Più avanti metti il piede, più lavoro va su gluteo e femorale e meno sul ginocchio. Scendi finché il ginocchio dietro sfiora terra." },
+            { id: 'affondi', name: 'Affondi in camminata con manubri', equipment: 'manubri', note: "Passo in avanti, scendi, ti rialzi portando avanti l'altra gamba. Camminando il ginocchio davanti assorbe anche la frenata del passo, quindi carica più dell'affondo indietro: usalo nei periodi in cui le ginocchia stanno bene." },
+            { id: 'squat', name: 'Squat con bilanciere', equipment: 'bilanciere', shoulder: 'caution', note: "Bilanciere sulla mensola dei trapezi, mai alto sul collo, presa larga e gomiti sotto. Scendi finché il bacino non comincia a retrovertersi. È il movimento più completo che hai, ma ti chiede di reggere il bilanciere con le mani e la schiena: nei periodi in cui polsi o zona interscapolare danno fastidio, non è il posto giusto dove insistere." }
           ],
-          note: "Manubri lungo i fianchi, fai un passo indietro e scendi finch\u00e9 il ginocchio di dietro sfiora terra, poi risali spingendo con il tallone della gamba davanti. Tutte le ripetizioni di una gamba, poi l'altra. Indietro e non in avanti per un motivo preciso: il piede davanti resta fermo dov'era, quindi lo stinco resta quasi verticale e il ginocchio non scivola oltre la punta. \u00c8 il modo pi\u00f9 gentile di caricare il quadricipite con un carico serio. Busto leggermente inclinato in avanti: pi\u00f9 ti inclini, pi\u00f9 lavora il gluteo e meno il ginocchio."
+          note: "Manubri lungo i fianchi, fai un passo indietro e scendi finché il ginocchio di dietro sfiora terra, poi risali spingendo con il tallone della gamba davanti. Tutte le ripetizioni di una gamba, poi l'altra. Indietro e non in avanti per un motivo preciso: il piede davanti resta fermo dov'era, quindi lo stinco resta quasi verticale e il ginocchio non scivola oltre la punta. È il modo più gentile di caricare il quadricipite con un carico serio. Busto leggermente inclinato in avanti: più ti inclini, più lavora il gluteo e meno il ginocchio."
         },
         {
           id: 'stacco-rumeno',
@@ -86,7 +86,7 @@
           alts: [
             { id: 'sissy-squat', name: 'Sissy squat assistito', equipment: 'corpo libero', note: "In piedi tenendoti a un supporto, ti inclini indietro piegando le ginocchia e tenendo il bacino in linea con le spalle. Lavora il quadricipite in allungamento. Carico a 0, registra le ripetizioni." }
           ],
-          note: "Schienale regolato in modo che il ginocchio sia allineato con il perno della macchina, cuscinetto sopra la caviglia e non sullo stinco. Estendi fino a bloccare il ginocchio e tieni mezzo secondo contratto, poi scendi lento. È un movimento che non hai mai fatto e che manca: è l'unico modo di caricare il quadricipite senza coinvolgere anca e schiena, quindi è dove puoi spingere quando il resto della seduta ti ha già stancato. Se c'è un tratto in cui il ginocchio pinza, togli quella parte: lavora solo dove non fa male invece di ridurre il carico."
+          note: "Schienale regolato in modo che il ginocchio sia allineato con il perno della macchina, cuscinetto sopra la caviglia e non sullo stinco. Estendi fino a bloccare il ginocchio e tieni mezzo secondo contratto, poi scendi lento. È un movimento che non hai mai fatto e che manca: è l'unico modo di caricare il quadricipite senza coinvolgere anca e schiena, quindi è dove puoi spingere quando il resto della seduta ti ha già stancato. Il ginocchio qui non ti ha mai dato fastidio, quindi usa tutta l'escursione: è proprio nell'ultimo tratto, a gamba tesa, che il quadricipite lavora di più."
         },
         {
           id: 'leg-curl-sdraiato',
@@ -103,16 +103,16 @@
         },
         {
           id: 'iperestensione-45',
-          name: 'Iperestensione a 45\u00b0',
+          name: 'Iperestensione a 45°',
           group: 'gambe',
           equipment: 'corpo libero',
           sets: 3, reps: '10-15', restSec: 90,
           shoulder: 'safe',
           alts: [
-            { id: 'pull-through', name: 'Pull-through ai cavi', equipment: 'cavi', note: "Di spalle al cavo basso con la corda fra le gambe, mandi indietro il bacino tenendo le braccia morte e poi chiudi l'anca stando in piedi. Stesso schema dello stacco rumeno ma con la resistenza che tira indietro invece che in gi\u00f9: la schiena non regge niente, lavorano solo i glutei." },
-            { id: 'hip-thrust-macchina', name: 'Hip thrust a macchina', equipment: 'macchine', note: "Schiena contro lo schienale, cuscinetto sulle creste iliache, spingi con i talloni e chiudi l'anca con un secondo di pausa in alto. \u00c8 l'esercizio che carica il gluteo meglio di qualsiasi altro: resta qui se un giorno cambi idea." }
+            { id: 'pull-through', name: 'Pull-through ai cavi', equipment: 'cavi', note: "Di spalle al cavo basso con la corda fra le gambe, mandi indietro il bacino tenendo le braccia morte e poi chiudi l'anca stando in piedi. Stesso schema dello stacco rumeno ma con la resistenza che tira indietro invece che in giù: la schiena non regge niente, lavorano solo i glutei." },
+            { id: 'hip-thrust-macchina', name: 'Hip thrust a macchina', equipment: 'macchine', note: "Schiena contro lo schienale, cuscinetto sulle creste iliache, spingi con i talloni e chiudi l'anca con un secondo di pausa in alto. È l'esercizio che carica il gluteo meglio di qualsiasi altro: resta qui se un giorno cambi idea." }
           ],
-          note: "Sulla panca a 45\u00b0, cuscinetto appena sotto le creste iliache in modo che l'anca possa piegarsi liberamente. Scendi mandando gi\u00f9 il busto con la schiena dritta, poi risali chiudendo l'anca e fermati quando busto e gambe sono in linea: non inarcarti oltre. Per sentirlo sui glutei e non sulla lombare, arrotola leggermente il bacino e tieni il mento basso. Carica tenendo un disco al petto. Prende il posto dell'hip thrust: stesso lavoro di chiusura d'anca, senza montaggio, senza bilanciere sul bacino e senza la parte che detesti."
+          note: "Sulla panca a 45°, cuscinetto appena sotto le creste iliache in modo che l'anca possa piegarsi liberamente. Scendi mandando giù il busto con la schiena dritta, poi risali chiudendo l'anca e fermati quando busto e gambe sono in linea: non inarcarti oltre. Per sentirlo sui glutei e non sulla lombare, arrotola leggermente il bacino e tieni il mento basso. Carica tenendo un disco al petto. Prende il posto dell'hip thrust: stesso lavoro di chiusura d'anca, senza montaggio, senza bilanciere sul bacino e senza la parte che detesti."
         },
         {
           id: 'calf-in-piedi',
